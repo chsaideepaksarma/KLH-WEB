@@ -1,0 +1,6 @@
+{
+  "name": "KLH Academic Rules Assistant",
+  "description": "Document-grounded academic rules assistant with role-based student and faculty dashboards, CSV storage, deterministic academic engine, and Groq-powered RAG citations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

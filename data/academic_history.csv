@@ -1,0 +1,38 @@
+record_id,student_id,semester,academic_year,credits_registered,credits_earned,sgpa,cgpa,active_backlogs,promotion_status,remarks,is_deleted,data_origin,updated_at
+DEMO-HST-0002-S1,2710030002,1,2024-25,20,20,9.65,9.65,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0002-S2,2710030002,2,2024-25,20,20,9.65,9.65,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0002-S3,2710030002,3,2025-26,22,22,9.68,9.66,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0003-S1,2710030003,1,2024-25,20,20,6.80,6.80,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0003-S2,2710030003,2,2024-25,20,20,6.45,6.62,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0003-S3,2710030003,3,2025-26,22,22,6.14,6.45,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0004-S1,2710030004,1,2024-25,20,20,7.65,7.65,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0004-S2,2710030004,2,2024-25,20,20,7.65,7.65,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0004-S3,2710030004,3,2025-26,22,22,7.68,7.66,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0005-S1,2710030005,1,2024-25,20,20,7.95,7.95,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0005-S2,2710030005,2,2024-25,20,20,7.75,7.85,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0005-S3,2710030005,3,2025-26,22,22,7.45,7.71,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0006-S1,2710030006,1,2024-25,20,20,7.30,7.30,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0006-S2,2710030006,2,2024-25,20,13,7.46,7.36,0,Pending Results,Two course grades not yet published (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0007-S1,2710030007,1,2024-25,20,16,3.80,3.80,1,Course-based progression (backlog present),Academic difficulty scenario (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0008-S1,2710030008,1,2024-25,20,20,7.65,7.65,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0008-S2,2710030008,2,2024-25,20,20,7.45,7.55,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0008-S3,2710030008,3,2025-26,22,22,7.64,7.58,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0010-S1,2710030010,1,2024-25,20,20,7.25,7.25,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0010-S2,2710030010,2,2024-25,20,16,5.40,6.33,1,Course-based progression (backlog present),Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0010-S3,2710030010,3,2025-26,22,22,6.77,6.48,1,Course-based progression (backlog present),Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0011-S1,2710030011,1,2024-25,20,20,9.10,9.10,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0011-S2,2710030011,2,2024-25,20,20,9.15,9.12,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0011-S3,2710030011,3,2025-26,22,22,9.14,9.13,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0011-S4,2710030011,4,2025-26,22,22,9.36,9.19,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0011-S5,2710030011,5,2025-26,21,21,9.52,9.26,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0012-S1,2710030012,1,2024-25,20,20,7.95,7.95,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0012-S2,2710030012,2,2024-25,20,20,7.65,7.80,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0012-S3,2710030012,3,2025-26,22,22,7.64,7.74,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0013-S1,2710030013,1,2024-25,20,20,7.45,7.45,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0013-S2,2710030013,2,2024-25,20,20,7.50,7.47,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0013-S3,2710030013,3,2025-26,22,22,7.45,7.47,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0014-S1,2710030014,1,2024-25,20,20,8.05,8.05,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0014-S3,2710030014,3,2025-26,22,22,8.05,7.97,0,Promoted,Semester 2 summary row intentionally missing (synthetic demo gap),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0015-S1,2710030015,1,2024-25,20,20,7.55,7.55,0,Promoted,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0015-S2,2710030015,2,2024-25,20,17,6.70,7.12,1,Course-based progression (backlog present),Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-HST-0015-S3,2710030015,3,2025-26,22,22,7.27,7.18,1,Course-based progression (backlog present),Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z

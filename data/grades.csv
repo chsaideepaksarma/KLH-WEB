@@ -1,0 +1,235 @@
+record_id,student_id,semester,course_code,course_name,credits,grade,grade_points,result_status,exam_type,is_deleted,data_origin,updated_at
+DEMO-GRD-0002-S1-25MT1101,2710030002,1,25MT1101,Linear Algebra and Calculus,4,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0002-S1-25CS1101,2710030002,1,25CS1101,Computational Thinking and Programming,4,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0002-S1-25PH1101,2710030002,1,25PH1101,Engineering Physics,4,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0002-S1-25EC1101,2710030002,1,25EC1101,Digital Logic Foundations,3,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0002-S1-25HS1101,2710030002,1,25HS1101,Professional Communication,3,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0002-S1-25SD1101,2710030002,1,25SD1101,Engineering Design Studio,2,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0002-S2-25MT1201,2710030002,2,25MT1201,Probability and Statistics,4,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0002-S2-25CS1201,2710030002,2,25CS1201,Data Structures and Algorithms,4,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0002-S2-25AD1201,2710030002,2,25AD1201,Foundations of Data Science,4,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0002-S2-25CS1202,2710030002,2,25CS1202,Object-Oriented Programming,3,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0002-S2-25HS1201,2710030002,2,25HS1201,Design Thinking and Ethics,3,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0002-S2-25SD1202,2710030002,2,25SD1202,Python Programming Lab,2,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0002-S3-25AD2101,2710030002,3,25AD2101,Database Management Systems,4,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0002-S3-25AD2102,2710030002,3,25AD2102,Operating Systems,4,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0002-S3-25AD2103,2710030002,3,25AD2103,Machine Learning Fundamentals,4,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0002-S3-25MT2101,2710030002,3,25MT2101,Discrete Mathematics,4,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0002-S3-25OE2101,2710030002,3,25OE2101,Environmental Sustainability,3,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0002-S3-25SD2101,2710030002,3,25SD2101,Full-Stack Engineering Skill Lab,3,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0003-S1-25MT1101,2710030003,1,25MT1101,Linear Algebra and Calculus,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0003-S1-25CS1101,2710030003,1,25CS1101,Computational Thinking and Programming,4,B,6,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0003-S1-25PH1101,2710030003,1,25PH1101,Engineering Physics,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0003-S1-25EC1101,2710030003,1,25EC1101,Digital Logic Foundations,3,B,6,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0003-S1-25HS1101,2710030003,1,25HS1101,Professional Communication,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0003-S1-25SD1101,2710030003,1,25SD1101,Engineering Design Studio,2,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0003-S2-25MT1201,2710030003,2,25MT1201,Probability and Statistics,4,B,6,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0003-S2-25CS1201,2710030003,2,25CS1201,Data Structures and Algorithms,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0003-S2-25AD1201,2710030003,2,25AD1201,Foundations of Data Science,4,B,6,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0003-S2-25CS1202,2710030003,2,25CS1202,Object-Oriented Programming,3,B,6,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0003-S2-25HS1201,2710030003,2,25HS1201,Design Thinking and Ethics,3,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0003-S2-25SD1202,2710030003,2,25SD1202,Python Programming Lab,2,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0003-S3-25AD2101,2710030003,3,25AD2101,Database Management Systems,4,B,6,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0003-S3-25AD2102,2710030003,3,25AD2102,Operating Systems,4,C,5,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0003-S3-25AD2103,2710030003,3,25AD2103,Machine Learning Fundamentals,4,B,6,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0003-S3-25MT2101,2710030003,3,25MT2101,Discrete Mathematics,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0003-S3-25OE2101,2710030003,3,25OE2101,Environmental Sustainability,3,B,6,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0003-S3-25SD2101,2710030003,3,25SD2101,Full-Stack Engineering Skill Lab,3,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0004-S1-25MT1101,2710030004,1,25MT1101,Linear Algebra and Calculus,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0004-S1-25CS1101,2710030004,1,25CS1101,Computational Thinking and Programming,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0004-S1-25PH1101,2710030004,1,25PH1101,Engineering Physics,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0004-S1-25EC1101,2710030004,1,25EC1101,Digital Logic Foundations,3,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0004-S1-25HS1101,2710030004,1,25HS1101,Professional Communication,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0004-S1-25SD1101,2710030004,1,25SD1101,Engineering Design Studio,2,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0004-S2-25MT1201,2710030004,2,25MT1201,Probability and Statistics,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0004-S2-25CS1201,2710030004,2,25CS1201,Data Structures and Algorithms,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0004-S2-25AD1201,2710030004,2,25AD1201,Foundations of Data Science,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0004-S2-25CS1202,2710030004,2,25CS1202,Object-Oriented Programming,3,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0004-S2-25HS1201,2710030004,2,25HS1201,Design Thinking and Ethics,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0004-S2-25SD1202,2710030004,2,25SD1202,Python Programming Lab,2,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0004-S3-25AD2101,2710030004,3,25AD2101,Database Management Systems,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0004-S3-25AD2102,2710030004,3,25AD2102,Operating Systems,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0004-S3-25AD2103,2710030004,3,25AD2103,Machine Learning Fundamentals,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0004-S3-25MT2101,2710030004,3,25MT2101,Discrete Mathematics,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0004-S3-25OE2101,2710030004,3,25OE2101,Environmental Sustainability,3,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0004-S3-25SD2101,2710030004,3,25SD2101,Full-Stack Engineering Skill Lab,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0005-S1-25MT1101,2710030005,1,25MT1101,Linear Algebra and Calculus,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0005-S1-25CS1101,2710030005,1,25CS1101,Computational Thinking and Programming,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0005-S1-25PH1101,2710030005,1,25PH1101,Engineering Physics,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0005-S1-25EC1101,2710030005,1,25EC1101,Digital Logic Foundations,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0005-S1-25HS1101,2710030005,1,25HS1101,Professional Communication,3,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0005-S1-25SD1101,2710030005,1,25SD1101,Engineering Design Studio,2,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0005-S2-25MT1201,2710030005,2,25MT1201,Probability and Statistics,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0005-S2-25CS1201,2710030005,2,25CS1201,Data Structures and Algorithms,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0005-S2-25AD1201,2710030005,2,25AD1201,Foundations of Data Science,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0005-S2-25CS1202,2710030005,2,25CS1202,Object-Oriented Programming,3,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0005-S2-25HS1201,2710030005,2,25HS1201,Design Thinking and Ethics,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0005-S2-25SD1202,2710030005,2,25SD1202,Python Programming Lab,2,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0005-S3-25AD2101,2710030005,3,25AD2101,Database Management Systems,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0005-S3-25AD2102,2710030005,3,25AD2102,Operating Systems,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0005-S3-25AD2103,2710030005,3,25AD2103,Machine Learning Fundamentals,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0005-S3-25MT2101,2710030005,3,25MT2101,Discrete Mathematics,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0005-S3-25OE2101,2710030005,3,25OE2101,Environmental Sustainability,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0005-S3-25SD2101,2710030005,3,25SD2101,Full-Stack Engineering Skill Lab,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0006-S1-25MT1101,2710030006,1,25MT1101,Linear Algebra and Calculus,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0006-S1-25CS1101,2710030006,1,25CS1101,Computational Thinking and Programming,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0006-S1-25PH1101,2710030006,1,25PH1101,Engineering Physics,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0006-S1-25EC1101,2710030006,1,25EC1101,Digital Logic Foundations,3,B,6,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0006-S1-25HS1101,2710030006,1,25HS1101,Professional Communication,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0006-S1-25SD1101,2710030006,1,25SD1101,Engineering Design Studio,2,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0006-S2-25MT1201,2710030006,2,25MT1201,Probability and Statistics,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0006-S2-25CS1201,2710030006,2,25CS1201,Data Structures and Algorithms,4,,,,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0006-S2-25AD1201,2710030006,2,25AD1201,Foundations of Data Science,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0006-S2-25CS1202,2710030006,2,25CS1202,Object-Oriented Programming,3,,,,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0006-S2-25HS1201,2710030006,2,25HS1201,Design Thinking and Ethics,3,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0006-S2-25SD1202,2710030006,2,25SD1202,Python Programming Lab,2,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0007-S1-25MT1101,2710030007,1,25MT1101,Linear Algebra and Calculus,4,P,4,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0007-S1-25CS1101,2710030007,1,25CS1101,Computational Thinking and Programming,4,C,5,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0007-S1-25PH1101,2710030007,1,25PH1101,Engineering Physics,4,F,0,Fail,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0007-S1-25EC1101,2710030007,1,25EC1101,Digital Logic Foundations,3,P,4,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0007-S1-25HS1101,2710030007,1,25HS1101,Professional Communication,3,B,6,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0007-S1-25SD1101,2710030007,1,25SD1101,Engineering Design Studio,2,C,5,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0007-S2-25MT1201,2710030007,2,25MT1201,Probability and Statistics,4,C,5,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0007-S2-25CS1201,2710030007,2,25CS1201,Data Structures and Algorithms,4,P,4,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0007-S2-25AD1201,2710030007,2,25AD1201,Foundations of Data Science,4,P,4,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0007-S2-25CS1202,2710030007,2,25CS1202,Object-Oriented Programming,3,F,0,Fail,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0007-S2-25HS1201,2710030007,2,25HS1201,Design Thinking and Ethics,3,B,6,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0007-S2-25SD1202,2710030007,2,25SD1202,Python Programming Lab,2,C,5,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0008-S1-25MT1101,2710030008,1,25MT1101,Linear Algebra and Calculus,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0008-S1-25CS1101,2710030008,1,25CS1101,Computational Thinking and Programming,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0008-S1-25PH1101,2710030008,1,25PH1101,Engineering Physics,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0008-S1-25EC1101,2710030008,1,25EC1101,Digital Logic Foundations,3,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0008-S1-25HS1101,2710030008,1,25HS1101,Professional Communication,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0008-S1-25SD1101,2710030008,1,25SD1101,Engineering Design Studio,2,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0008-S2-25MT1201,2710030008,2,25MT1201,Probability and Statistics,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0008-S2-25CS1201,2710030008,2,25CS1201,Data Structures and Algorithms,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0008-S2-25AD1201,2710030008,2,25AD1201,Foundations of Data Science,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0008-S2-25CS1202,2710030008,2,25CS1202,Object-Oriented Programming,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0008-S2-25HS1201,2710030008,2,25HS1201,Design Thinking and Ethics,3,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0008-S2-25SD1202,2710030008,2,25SD1202,Python Programming Lab,2,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0008-S3-25AD2101,2710030008,3,25AD2101,Database Management Systems,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0008-S3-25AD2102,2710030008,3,25AD2102,Operating Systems,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0008-S3-25AD2103,2710030008,3,25AD2103,Machine Learning Fundamentals,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0008-S3-25MT2101,2710030008,3,25MT2101,Discrete Mathematics,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0008-S3-25OE2101,2710030008,3,25OE2101,Environmental Sustainability,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0008-S3-25SD2101,2710030008,3,25SD2101,Full-Stack Engineering Skill Lab,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0010-S1-25MT1101,2710030010,1,25MT1101,Linear Algebra and Calculus,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0010-S1-25CS1101,2710030010,1,25CS1101,Computational Thinking and Programming,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0010-S1-25PH1101,2710030010,1,25PH1101,Engineering Physics,4,B,6,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0010-S1-25EC1101,2710030010,1,25EC1101,Digital Logic Foundations,3,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0010-S1-25HS1101,2710030010,1,25HS1101,Professional Communication,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0010-S1-25SD1101,2710030010,1,25SD1101,Engineering Design Studio,2,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0010-S2-25MT1201,2710030010,2,25MT1201,Probability and Statistics,4,B,6,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0010-S2-25CS1201,2710030010,2,25CS1201,Data Structures and Algorithms,4,F,0,Fail,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0010-S2-25AD1201,2710030010,2,25AD1201,Foundations of Data Science,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0010-S2-25CS1202,2710030010,2,25CS1202,Object-Oriented Programming,3,B,6,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0010-S2-25HS1201,2710030010,2,25HS1201,Design Thinking and Ethics,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0010-S2-25SD1202,2710030010,2,25SD1202,Python Programming Lab,2,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0010-S3-25AD2101,2710030010,3,25AD2101,Database Management Systems,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0010-S3-25AD2102,2710030010,3,25AD2102,Operating Systems,4,B,6,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0010-S3-25AD2103,2710030010,3,25AD2103,Machine Learning Fundamentals,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0010-S3-25MT2101,2710030010,3,25MT2101,Discrete Mathematics,4,B,6,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0010-S3-25OE2101,2710030010,3,25OE2101,Environmental Sustainability,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0010-S3-25SD2101,2710030010,3,25SD2101,Full-Stack Engineering Skill Lab,3,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S1-25MT1101,2710030011,1,25MT1101,Linear Algebra and Calculus,4,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S1-25CS1101,2710030011,1,25CS1101,Computational Thinking and Programming,4,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S1-25PH1101,2710030011,1,25PH1101,Engineering Physics,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S1-25EC1101,2710030011,1,25EC1101,Digital Logic Foundations,3,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S1-25HS1101,2710030011,1,25HS1101,Professional Communication,3,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S1-25SD1101,2710030011,1,25SD1101,Engineering Design Studio,2,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S2-25MT1201,2710030011,2,25MT1201,Probability and Statistics,4,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S2-25CS1201,2710030011,2,25CS1201,Data Structures and Algorithms,4,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S2-25AD1201,2710030011,2,25AD1201,Foundations of Data Science,4,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S2-25CS1202,2710030011,2,25CS1202,Object-Oriented Programming,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S2-25HS1201,2710030011,2,25HS1201,Design Thinking and Ethics,3,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S2-25SD1202,2710030011,2,25SD1202,Python Programming Lab,2,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S3-25AD2101,2710030011,3,25AD2101,Database Management Systems,4,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S3-25AD2102,2710030011,3,25AD2102,Operating Systems,4,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S3-25AD2103,2710030011,3,25AD2103,Machine Learning Fundamentals,4,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S3-25MT2101,2710030011,3,25MT2101,Discrete Mathematics,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S3-25OE2101,2710030011,3,25OE2101,Environmental Sustainability,3,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S3-25SD2101,2710030011,3,25SD2101,Full-Stack Engineering Skill Lab,3,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S4-25AD2201,2710030011,4,25AD2201,Deep Learning and Neural Networks,4,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S4-25AD2202,2710030011,4,25AD2202,Computer Networks,4,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S4-25AD2203,2710030011,4,25AD2203,Big Data Analytics,4,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S4-25PE2201,2710030011,4,25PE2201,Natural Language Processing,3,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S4-25HS2201,2710030011,4,25HS2201,Engineering Economics,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S4-25SD2201,2710030011,4,25SD2201,Applied AI Project Lab,4,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S5-25AD3101,2710030011,5,25AD3101,Reinforcement Learning,4,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S5-25AD3102,2710030011,5,25AD3102,Cloud Computing Architecture,4,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S5-25PE3101,2710030011,5,25PE3101,Computer Vision,3,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S5-25PE3102,2710030011,5,25PE3102,Information Retrieval Systems,3,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S5-25OE3101,2710030011,5,25OE3101,Financial Analytics,3,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0011-S5-25PR3101,2710030011,5,25PR3101,Mini Project,4,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0012-S1-25MT1101,2710030012,1,25MT1101,Linear Algebra and Calculus,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0012-S1-25CS1101,2710030012,1,25CS1101,Computational Thinking and Programming,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0012-S1-25PH1101,2710030012,1,25PH1101,Engineering Physics,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0012-S1-25EC1101,2710030012,1,25EC1101,Digital Logic Foundations,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0012-S1-25HS1101,2710030012,1,25HS1101,Professional Communication,3,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0012-S1-25SD1101,2710030012,1,25SD1101,Engineering Design Studio,2,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0012-S2-25MT1201,2710030012,2,25MT1201,Probability and Statistics,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0012-S2-25CS1201,2710030012,2,25CS1201,Data Structures and Algorithms,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0012-S2-25AD1201,2710030012,2,25AD1201,Foundations of Data Science,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0012-S2-25CS1202,2710030012,2,25CS1202,Object-Oriented Programming,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0012-S2-25HS1201,2710030012,2,25HS1201,Design Thinking and Ethics,3,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0012-S2-25SD1202,2710030012,2,25SD1202,Python Programming Lab,2,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0012-S3-25AD2101,2710030012,3,25AD2101,Database Management Systems,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0012-S3-25AD2102,2710030012,3,25AD2102,Operating Systems,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0012-S3-25AD2103,2710030012,3,25AD2103,Machine Learning Fundamentals,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0012-S3-25MT2101,2710030012,3,25MT2101,Discrete Mathematics,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0012-S3-25OE2101,2710030012,3,25OE2101,Environmental Sustainability,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0012-S3-25SD2101,2710030012,3,25SD2101,Full-Stack Engineering Skill Lab,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0013-S1-25MT1101,2710030013,1,25MT1101,Linear Algebra and Calculus,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0013-S1-25CS1101,2710030013,1,25CS1101,Computational Thinking and Programming,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0013-S1-25PH1101,2710030013,1,25PH1101,Engineering Physics,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0013-S1-25EC1101,2710030013,1,25EC1101,Digital Logic Foundations,3,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0013-S1-25HS1101,2710030013,1,25HS1101,Professional Communication,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0013-S1-25SD1101,2710030013,1,25SD1101,Engineering Design Studio,2,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0013-S2-25MT1201,2710030013,2,25MT1201,Probability and Statistics,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0013-S2-25CS1201,2710030013,2,25CS1201,Data Structures and Algorithms,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0013-S2-25AD1201,2710030013,2,25AD1201,Foundations of Data Science,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0013-S2-25CS1202,2710030013,2,25CS1202,Object-Oriented Programming,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0013-S2-25HS1201,2710030013,2,25HS1201,Design Thinking and Ethics,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0013-S2-25SD1202,2710030013,2,25SD1202,Python Programming Lab,2,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0013-S3-25AD2101,2710030013,3,25AD2101,Database Management Systems,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0013-S3-25AD2102,2710030013,3,25AD2102,Operating Systems,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0013-S3-25AD2103,2710030013,3,25AD2103,Machine Learning Fundamentals,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0013-S3-25MT2101,2710030013,3,25MT2101,Discrete Mathematics,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0013-S3-25OE2101,2710030013,3,25OE2101,Environmental Sustainability,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0013-S3-25SD2101,2710030013,3,25SD2101,Full-Stack Engineering Skill Lab,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0014-S1-25MT1101,2710030014,1,25MT1101,Linear Algebra and Calculus,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0014-S1-25CS1101,2710030014,1,25CS1101,Computational Thinking and Programming,4,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0014-S1-25PH1101,2710030014,1,25PH1101,Engineering Physics,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0014-S1-25EC1101,2710030014,1,25EC1101,Digital Logic Foundations,3,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0014-S1-25HS1101,2710030014,1,25HS1101,Professional Communication,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0014-S1-25SD1101,2710030014,1,25SD1101,Engineering Design Studio,2,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0014-S2-25MT1201,2710030014,2,25MT1201,Probability and Statistics,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0014-S2-25CS1201,2710030014,2,25CS1201,Data Structures and Algorithms,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0014-S2-25AD1201,2710030014,2,25AD1201,Foundations of Data Science,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0014-S2-25CS1202,2710030014,2,25CS1202,Object-Oriented Programming,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0014-S2-25HS1201,2710030014,2,25HS1201,Design Thinking and Ethics,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0014-S2-25SD1202,2710030014,2,25SD1202,Python Programming Lab,2,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0014-S3-25AD2101,2710030014,3,25AD2101,Database Management Systems,4,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0014-S3-25AD2102,2710030014,3,25AD2102,Operating Systems,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0014-S3-25AD2103,2710030014,3,25AD2103,Machine Learning Fundamentals,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0014-S3-25MT2101,2710030014,3,25MT2101,Discrete Mathematics,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0014-S3-25OE2101,2710030014,3,25OE2101,Environmental Sustainability,3,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0014-S3-25SD2101,2710030014,3,25SD2101,Full-Stack Engineering Skill Lab,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0015-S1-25MT1101,2710030015,1,25MT1101,Linear Algebra and Calculus,4,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0015-S1-25CS1101,2710030015,1,25CS1101,Computational Thinking and Programming,4,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0015-S1-25PH1101,2710030015,1,25PH1101,Engineering Physics,4,C,5,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0015-S1-25EC1101,2710030015,1,25EC1101,Digital Logic Foundations,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0015-S1-25HS1101,2710030015,1,25HS1101,Professional Communication,3,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0015-S1-25SD1101,2710030015,1,25SD1101,Engineering Design Studio,2,B,6,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0015-S2-25MT1201,2710030015,2,25MT1201,Probability and Statistics,4,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0015-S2-25CS1201,2710030015,2,25CS1201,Data Structures and Algorithms,4,C,5,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0015-S2-25AD1201,2710030015,2,25AD1201,Foundations of Data Science,4,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0015-S2-25CS1202,2710030015,2,25CS1202,Object-Oriented Programming,3,F,0,Fail,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0015-S2-25HS1201,2710030015,2,25HS1201,Design Thinking and Ethics,3,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0015-S2-25SD1202,2710030015,2,25SD1202,Python Programming Lab,2,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0015-S3-25AD2101,2710030015,3,25AD2101,Database Management Systems,4,A,8,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0015-S3-25AD2102,2710030015,3,25AD2102,Operating Systems,4,B,6,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0015-S3-25AD2103,2710030015,3,25AD2103,Machine Learning Fundamentals,4,O,10,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0015-S3-25MT2101,2710030015,3,25MT2101,Discrete Mathematics,4,P,4,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0015-S3-25OE2101,2710030015,3,25OE2101,Environmental Sustainability,3,A+,9,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-GRD-0015-S3-25SD2101,2710030015,3,25SD2101,Full-Stack Engineering Skill Lab,3,B+,7,Pass,Regular,false,synthetic_demo,2026-12-22T06:19:47.875699Z

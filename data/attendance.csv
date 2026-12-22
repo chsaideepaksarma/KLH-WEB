@@ -1,0 +1,73 @@
+record_id,student_id,semester,course_code,course_name,classes_conducted,classes_attended,condonation_status,remarks,is_deleted,data_origin,updated_at
+DEMO-ATT-0002-S4-25AD2201,2710030002,4,25AD2201,Deep Learning and Neural Networks,40,38,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0002-S4-25AD2202,2710030002,4,25AD2202,Computer Networks,40,39,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0002-S4-25AD2203,2710030002,4,25AD2203,Big Data Analytics,40,37,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0002-S4-25PE2201,2710030002,4,25PE2201,Natural Language Processing,30,28,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0002-S4-25HS2201,2710030002,4,25HS2201,Engineering Economics,30,29,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0002-S4-25SD2201,2710030002,4,25SD2201,Applied AI Project Lab,40,38,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0003-S4-25AD2201,2710030003,4,25AD2201,Deep Learning and Neural Networks,40,26,None,Attendance below 85% minimum threshold (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0003-S4-25AD2202,2710030003,4,25AD2202,Computer Networks,40,27,None,Attendance below 85% minimum threshold (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0003-S4-25AD2203,2710030003,4,25AD2203,Big Data Analytics,40,28,None,Attendance below 85% minimum threshold (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0003-S4-25PE2201,2710030003,4,25PE2201,Natural Language Processing,30,20,None,Attendance below 85% minimum threshold (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0003-S4-25HS2201,2710030003,4,25HS2201,Engineering Economics,30,21,None,Attendance below 85% minimum threshold (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0003-S4-25SD2201,2710030003,4,25SD2201,Applied AI Project Lab,40,29,None,Attendance below 85% minimum threshold (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0004-S4-25AD2201,2710030004,4,25AD2201,Deep Learning and Neural Networks,40,35,None,Borderline above 85% threshold (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0004-S4-25AD2202,2710030004,4,25AD2202,Computer Networks,40,34,None,Borderline above 85% threshold (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0004-S4-25AD2203,2710030004,4,25AD2203,Big Data Analytics,40,35,None,Borderline above 85% threshold (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0004-S4-25PE2201,2710030004,4,25PE2201,Natural Language Processing,30,26,None,Borderline above 85% threshold (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0004-S4-25HS2201,2710030004,4,25HS2201,Engineering Economics,30,26,None,Borderline above 85% threshold (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0004-S4-25SD2201,2710030004,4,25SD2201,Applied AI Project Lab,40,34,None,Borderline above 85% threshold (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0005-S4-25AD2201,2710030005,4,25AD2201,Deep Learning and Neural Networks,40,31,Pending Medical Review,Medical condonation application submitted; status is PENDING approval (not yet approved),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0005-S4-25AD2202,2710030005,4,25AD2202,Computer Networks,40,30,Pending Medical Review,Medical condonation application submitted; status is PENDING approval (not yet approved),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0005-S4-25AD2203,2710030005,4,25AD2203,Big Data Analytics,40,31,Pending Medical Review,Medical condonation application submitted; status is PENDING approval (not yet approved),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0005-S4-25PE2201,2710030005,4,25PE2201,Natural Language Processing,30,23,Pending Medical Review,Medical condonation application submitted; status is PENDING approval (not yet approved),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0005-S4-25HS2201,2710030005,4,25HS2201,Engineering Economics,30,23,Pending Medical Review,Medical condonation application submitted; status is PENDING approval (not yet approved),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0005-S4-25SD2201,2710030005,4,25SD2201,Applied AI Project Lab,40,32,Pending Medical Review,Medical condonation application submitted; status is PENDING approval (not yet approved),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0006-S3-25AD2101,2710030006,3,25AD2101,Database Management Systems,40,36,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0006-S3-25AD2102,2710030006,3,25AD2102,Operating Systems,40,35,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0006-S3-25AD2103,2710030006,3,25AD2103,Machine Learning Fundamentals,40,34,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0006-S3-25MT2101,2710030006,3,25MT2101,Discrete Mathematics,40,37,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0006-S3-25OE2101,2710030006,3,25OE2101,Environmental Sustainability,30,28,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0006-S3-25SD2101,2710030006,3,25SD2101,Full-Stack Engineering Skill Lab,40,36,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0007-S3-25AD2101,2710030007,3,25AD2101,Database Management Systems,40,29,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0007-S3-25AD2102,2710030007,3,25AD2102,Operating Systems,40,30,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0007-S3-25AD2103,2710030007,3,25AD2103,Machine Learning Fundamentals,40,28,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0007-S3-25MT2101,2710030007,3,25MT2101,Discrete Mathematics,40,31,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0007-S3-25OE2101,2710030007,3,25OE2101,Environmental Sustainability,30,23,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0007-S3-25SD2101,2710030007,3,25SD2101,Full-Stack Engineering Skill Lab,40,30,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0008-S4-25AD2201,2710030008,4,25AD2201,Deep Learning and Neural Networks,40,36,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0008-S4-25AD2202,2710030008,4,25AD2202,Computer Networks,40,37,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0008-S4-25AD2203,2710030008,4,25AD2203,Big Data Analytics,40,35,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0008-S4-25PE2201,2710030008,4,25PE2201,Natural Language Processing,30,27,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0008-S4-25HS2201,2710030008,4,25HS2201,Engineering Economics,30,28,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0008-S4-25SD2201,2710030008,4,25SD2201,Applied AI Project Lab,40,36,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0009-S1-25MT1101,2710030009,1,25MT1101,Linear Algebra and Calculus,20,19,None,Newly enrolled Sem 1 student (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0009-S1-25CS1101,2710030009,1,25CS1101,Computational Thinking and Programming,20,18,None,Newly enrolled Sem 1 student (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0009-S1-25PH1101,2710030009,1,25PH1101,Engineering Physics,20,19,None,Newly enrolled Sem 1 student (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0009-S1-25EC1101,2710030009,1,25EC1101,Digital Logic Foundations,15,14,None,Newly enrolled Sem 1 student (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0009-S1-25HS1101,2710030009,1,25HS1101,Professional Communication,15,15,None,Newly enrolled Sem 1 student (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0009-S1-25SD1101,2710030009,1,25SD1101,Engineering Design Studio,10,10,None,Newly enrolled Sem 1 student (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0010-S4-25AD2201,2710030010,4,25AD2201,Deep Learning and Neural Networks,40,35,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0010-S4-25AD2202,2710030010,4,25AD2202,Computer Networks,40,34,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0010-S4-25AD2203,2710030010,4,25AD2203,Big Data Analytics,40,36,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0010-S4-25PE2201,2710030010,4,25PE2201,Natural Language Processing,30,26,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0010-S4-25HS2201,2710030010,4,25HS2201,Engineering Economics,30,27,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0010-S4-25SD2201,2710030010,4,25SD2201,Applied AI Project Lab,40,35,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0011-S6-25AD3201,2710030011,6,25AD3201,Generative AI Systems,40,38,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0011-S6-25AD3202,2710030011,6,25AD3202,MLOps and Model Deployment,40,37,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0011-S6-25PE3201,2710030011,6,25PE3201,AI Ethics and Governance,30,28,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0011-S6-25PE3202,2710030011,6,25PE3202,Distributed Systems,30,29,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0011-S6-25MN3201,2710030011,6,25MN3201,Minor Elective: Quantitative Finance,40,36,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0011-S6-25PR3201,2710030011,6,25PR3201,Capstone Design Phase I,40,39,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0014-S4-25AD2201,2710030014,4,25AD2201,Deep Learning and Neural Networks,40,36,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0014-S4-25AD2202,2710030014,4,25AD2202,Computer Networks,40,35,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0014-S4-25AD2203,2710030014,4,25AD2203,Big Data Analytics,40,34,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0014-S4-25PE2201,2710030014,4,25PE2201,Natural Language Processing,30,27,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0014-S4-25HS2201,2710030014,4,25HS2201,Engineering Economics,30,26,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0014-S4-25SD2201,2710030014,4,25SD2201,Applied AI Project Lab,40,35,None,Synthetic demonstration record,false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0015-S4-25AD2201,2710030015,4,25AD2201,Deep Learning and Neural Networks,40,38,None,Mixed attendance across courses (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0015-S4-25AD2202,2710030015,4,25AD2202,Computer Networks,40,28,None,Mixed attendance across courses (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0015-S4-25AD2203,2710030015,4,25AD2203,Big Data Analytics,40,36,None,Mixed attendance across courses (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0015-S4-25PE2201,2710030015,4,25PE2201,Natural Language Processing,30,21,None,Mixed attendance across courses (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0015-S4-25HS2201,2710030015,4,25HS2201,Engineering Economics,30,27,None,Mixed attendance across courses (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
+DEMO-ATT-0015-S4-25SD2201,2710030015,4,25SD2201,Applied AI Project Lab,40,34,None,Mixed attendance across courses (synthetic demo),false,synthetic_demo,2026-12-22T06:19:47.875699Z
